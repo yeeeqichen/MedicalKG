@@ -1,2 +1,31 @@
 test.py
 venv/*
+
+# Testing artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.tox/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude settings
+.claude/*
